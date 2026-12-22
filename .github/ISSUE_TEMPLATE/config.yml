@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Partner forum
+    url: https://github.com/invariant-research-lab/battery-modeling---diagnostics/blob/main/forum.md
+    about: Ask a general question or discuss ideas in the shared forum.
+  - name: Request Evaluation Access
+    url: https://github.com/invariant-research-lab/battery-modeling---diagnostics/blob/main/ACCESS.md#request-evaluation-access
+    about: Request an individual invitation to review detailed benchmarks and additional cases.
+  - name: Private contact
+    url: https://github.com/invariant-research-lab/battery-modeling---diagnostics/blob/main/pilot.md#private-contact
+    about: Arrange a confidential conversation with Invariant Research Lab outside shared issues and discussions.

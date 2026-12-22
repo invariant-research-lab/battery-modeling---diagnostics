@@ -1,0 +1,20 @@
+name: Technical question
+description: Discuss a result, a method of comparison or a new engineering constraint.
+title: "[Question] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a shared thread. Everyone with repository access can read it. Use a non-confidential example. For a private review, [request evaluation access](https://github.com/invariant-research-lab/battery-modeling---diagnostics/blob/main/ACCESS.md).
+  - type: input
+    id: topic
+    attributes:
+      label: Technology or topic
+      placeholder: P1, P2, P3, P4, P5, P6 or another battery question
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to discuss?
+      description: Include a short example or a test you would like to see.
+    validations:
+      required: true

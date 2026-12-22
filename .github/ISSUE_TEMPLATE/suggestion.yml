@@ -1,0 +1,43 @@
+name: Suggest an update
+description: Add a test case, request a clarification or flag a correction to the shared portfolio.
+title: "[Suggestion] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone with repository access can read this suggestion.** Use a non-confidential example. Keep private files, personal information and commercial discussions outside this issue. [Private contact](https://github.com/invariant-research-lab/battery-modeling---diagnostics/blob/main/pilot.md#private-contact)
+  - type: input
+    id: page
+    attributes:
+      label: Which page or technology?
+      placeholder: "P4, Simcenter Amesim, comparison guide or another section"
+  - type: dropdown
+    id: change
+    attributes:
+      label: Type of suggestion
+      options:
+        - Additional test case
+        - Missing application
+        - Benchmark clarification
+        - Correction
+        - Other suggestion
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What should we add or change?
+      description: Describe the observation and how another team could check it.
+      placeholder: "Compare a current reversal separately from a constant load."
+    validations:
+      required: true
+  - type: textarea
+    id: basis
+    attributes:
+      label: Supporting information (optional)
+      description: A public source or a non-confidential example is sufficient.
+  - type: checkboxes
+    id: audience
+    attributes:
+      label: Audience
+      options:
+        - label: This contribution is suitable for everyone with repository access.
+          required: true

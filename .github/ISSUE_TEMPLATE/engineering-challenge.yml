@@ -1,0 +1,61 @@
+name: Engineering challenge
+description: Propose a battery modeling or diagnostics project for evaluation.
+title: "[Project] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Propose an engineering project
+
+        **Shared with everyone who has access to this repository.** Other companies may read your issue and replies. Use a short, non-confidential example. Keep raw data, files, personal details, customer names and commercial terms out of this form. For a sensitive project, [arrange a private discussion](https://github.com/invariant-research-lab/battery-modeling---diagnostics/blob/main/pilot.md#private-contact).
+
+        A useful title names the task and the desired change. For example, "Shorten a repeat test without losing accuracy".
+  - type: input
+    id: team
+    attributes:
+      label: Team or organization (optional)
+      placeholder: "A general role such as BMS engineering is enough"
+  - type: input
+    id: area
+    attributes:
+      label: Area of interest
+      description: Choose one or more areas, describe a custom challenge or leave this open. P1 accuracy · P2 verification · P3 particles · P4 electrolyte · P5 diagnostics · P6 coupled engine
+      placeholder: "P4, P3 + P4, ageing and degradation, or another engineering challenge"
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would you like to solve?
+      description: Describe the engineering decision and the limitation you face today.
+      placeholder: "We need to distinguish two states without repeating the full measurement cycle."
+    validations:
+      required: true
+  - type: input
+    id: workflow
+    attributes:
+      label: Current platform or workflow (optional)
+      placeholder: "For example, Simcenter Amesim, COMSOL, Ionworks, PyBaMM or an in-house model"
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What result would justify a pilot?
+      description: Give a measurable goal and anything that must stay the same.
+      placeholder: "A shorter follow-up test with the same decision quality on the same records."
+    validations:
+      required: true
+  - type: dropdown
+    id: next-step
+    attributes:
+      label: Preferred next step
+      options:
+        - Discuss feasibility
+        - Compare a benchmark
+        - Plan an integration pilot
+        - Explore licensing separately
+        - Discuss a custom solution
+  - type: checkboxes
+    id: audience
+    attributes:
+      label: Audience
+      options:
+        - label: I understand that everyone with access to this repository can read my submission.
+          required: true

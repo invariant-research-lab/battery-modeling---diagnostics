@@ -1,0 +1,41 @@
+name: Battery challenge
+description: Describe an unresolved battery problem in a few sentences, even if it falls outside P1–P6.
+title: "[Challenge] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Tell us where you got stuck
+
+        **Everyone with repository access can read your issue and replies.** Use a non-confidential example. Leave out raw data, customer names, files and commercial details. For sensitive work, [arrange a private discussion](https://github.com/invariant-research-lab/battery-modeling---diagnostics/blob/main/pilot.md#private-contact).
+
+        A short description is enough. You can leave the last three questions blank.
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What problem are you trying to solve?"
+      placeholder: "Our model misses a voltage peak just after the current reverses."
+    validations:
+      required: true
+  - type: textarea
+    id: attempts
+    attributes:
+      label: "What have you tried so far?"
+      placeholder: "We reduced the time step. The peak is still missing."
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "What result would count as success?"
+      placeholder: "Detect the peak and report its timing within 1 ms."
+  - type: textarea
+    id: constraints
+    attributes:
+      label: "What constraints must the solution meet?"
+      placeholder: "Keep the same sensors and finish each run in under 10 seconds."
+  - type: checkboxes
+    id: visibility
+    attributes:
+      label: Sharing
+      options:
+        - label: This description is suitable for everyone with access to the repository.
+          required: true

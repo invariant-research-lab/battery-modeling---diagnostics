@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="44" viewBox="0 0 211 44" role="img" aria-label="Private Discussion">
+  <rect width="211" height="44" rx="7" fill="#123548"/>
+  <text x="16" y="27.3" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="650" fill="white">Private Discussion</text>
+  <g stroke="white" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="177" y="20" width="15" height="12" rx="2"/><path d="M180 20v-4a4.5 4.5 0 0 1 9 0v4m-4.5 5v2"/></g>
+</svg>
